@@ -233,9 +233,9 @@ storage, networking, containerized services and development infrastructure.
 ```text
                               Internet
                                  |
-                        Fizz router / gateway
+                        router / gateway
                                  |
-                     Omada 2.5G managed switch
+                           managed switch (VLAN incoming)
                                  |
           +----------------------+----------------------+----------------------+
           |                      |                      |                      |
@@ -243,9 +243,9 @@ storage, networking, containerized services and development infrastructure.
  critical services       dev / test / gaming       CI / compute          storage / data
           |                      |                      |                      |
    AdGuard DNS              Windows / Linux          Forgejo              ZFS pools
-   Caddy                    workstation VMs          runners               backups
-   Vaultwarden              templates / labs         automation            Nextcloud
-   Infisical                GPU workloads                                  Plex
+   Caddy                    workstation VMs          runners                backups
+   Vaultwarden             templates / labs         automation            Nextcloud
+   Infisical                GPU workloads                                    Plex
           |                      |                      |
           +----------------------+----------------------+
                                  |
