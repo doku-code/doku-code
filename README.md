@@ -217,7 +217,7 @@ stack built around Terraform, Ansible and Infisical.
 
 **Focus:** building reproducible infrastructure and operating the platform behind my own development workflow.
 
-[Forgejo IaC →](https://git.doku-lab.net/doku-code/homelab-iac) · [GitHub IaC →](https://github.com/doku-code/homelab-iac)
+[Forgejo IaC →](https://git.doku-lab.net/Homelab/homelab-iac) · [GitHub IaC →](https://github.com/doku-code/homelab-iac)
 
 </td>
 </tr>
