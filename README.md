@@ -163,7 +163,7 @@ MuleLogger imports and live packet capture through Styx.
 
 **Focus:** integrating game data, tooling and live system interaction.
 
-[Open repository →](/doku-code/D2Companion)
+[Forgejo repository →](https://git.doku-lab.net/doku-code/D2Companion)
 
 </td>
 
@@ -180,7 +180,7 @@ bringing a full project from development to a finished result.
 
 **Focus:** gameplay implementation and complete project delivery.
 
-[Open repository →](/doku-code/HarmonyAndHavoc)
+[Forgejo →](https://git.doku-lab.net/doku-code/HarmonyAndHavoc) · [GitHub →](https://github.com/doku-code/HarmonyAndHavoc)
 
 </td>
 </tr>
@@ -199,7 +199,7 @@ workflows and progressive cleanup of an existing codebase.
 
 **Focus:** modernization and maintenance of legacy software.
 
-[Open repository →](/doku-code/D2Dropper-remastered)
+[Forgejo repository →](https://git.doku-lab.net/doku-code/D2Dropper-remastered)
 
 </td>
 
@@ -209,14 +209,15 @@ workflows and progressive cleanup of an existing codebase.
 
 **Self-hosted development infrastructure**
 
-My development platform includes Proxmox, TrueNAS, Docker, Linux services,
-Forgejo, CI runners, reverse proxying, Infisical-backed secrets management and backup workflows.
+My development platform includes a multi-node Proxmox environment, TrueNAS,
+Linux services, Forgejo CI runners, monitoring, backup workflows and an IaC
+stack built around Terraform, Ansible and Infisical.
 
-`Proxmox` `TrueNAS` `Docker` `Forgejo` `Infisical` `CI/CD`
+`Proxmox` `TrueNAS` `Terraform` `Ansible` `Forgejo` `Infisical` `CI/CD`
 
-**Focus:** operating the infrastructure behind my own development workflow.
+**Focus:** building reproducible infrastructure and operating the platform behind my own development workflow.
 
-<a href="https://git.doku-lab.net/doku-code/doku-lab-wiki">Explore the lab →</a>
+[Forgejo IaC →](https://git.doku-lab.net/doku-code/homelab-iac) · [GitHub IaC →](https://github.com/doku-code/homelab-iac)
 
 </td>
 </tr>
@@ -230,45 +231,46 @@ The homelab is also an ongoing technical project spanning virtualization,
 storage, networking, containerized services and development infrastructure.
 
 ```text
-                         Internet
-                            |
-                        Cloudflare
-                            |
-                          Tunnel
-                            |
-                        AdGuard DNS
-                            |
-                          Caddy
-                            |
-                         Forgejo
-                        /       \
-                  PostgreSQL    CI
-                              Runners
+                              Internet
                                  |
-        +------------------------+------------------------+
-        |                        |                        |
-     Proxmox                  TrueNAS                   Linux
-  virtualization              storage                  services
-        |                        |                        |
-       VMs                    ZFS data                Infisical
-       LXCs                   backups            secrets management
+                        Fizz router / gateway
+                                 |
+                     Omada 2.5G managed switch
+                                 |
+          +----------------------+----------------------+----------------------+
+          |                      |                      |                      |
+      pve-core               pve-lab              pve-compute            TrueNAS SCALE
+ critical services       dev / test / gaming       CI / compute          storage / data
+          |                      |                      |                      |
+   AdGuard DNS              Windows / Linux          Forgejo              ZFS pools
+   Caddy                    workstation VMs          runners               backups
+   Vaultwarden              templates / labs         automation            Nextcloud
+   Infisical                GPU workloads                                  Plex
+          |                      |                      |
+          +----------------------+----------------------+
+                                 |
+                    Terraform + Ansible + Infisical
+                         reproducible deployment
+
+Cloudflare DNS / TLS  --->  public doku-lab.net services through Caddy
+GitHub <-------------> Forgejo repositories / mirrored development workflows
 ```
 
 The environment currently includes:
 
-- multi-host Proxmox virtualization
-- TrueNAS and ZFS-backed storage
-- Linux virtual machines and containers
-- Docker workloads
-- self-hosted Forgejo repositories
-- CI runners and automated workflows
-- Cloudflare Tunnel for public services
-- Caddy reverse proxying
-- internal DNS and service discovery
-- centralized secrets management with Infisical
-- monitoring and backup workflows
+- three Proxmox nodes with separate critical-services, lab/workstation and compute/CI roles
+- TrueNAS SCALE with ZFS-backed storage and backup workflows
+- Linux virtual machines and LXC containers
+- workstation and gaming VMs with shared hardware / GPU workloads
+- self-hosted Forgejo repositories plus selected GitHub mirrors
+- Forgejo CI runners and automated workflows
+- Terraform and Ansible for reproducible infrastructure deployment
+- Infisical-backed runtime secrets management
+- Caddy reverse proxying with Cloudflare DNS / TLS integration
+- AdGuard-backed internal DNS and service discovery
+- monitoring, backup and restore workflows
 
-`Proxmox` `TrueNAS` `ZFS` `Linux` `Docker` `Forgejo` `Infisical` `CI/CD` `Cloudflare` `Caddy`
+`Proxmox` `TrueNAS` `ZFS` `Linux` `Terraform` `Ansible` `Forgejo` `GitHub` `Infisical` `CI/CD` `Cloudflare` `Caddy`
 
 > Hosting the repositories is only one part of the project — maintaining the
 > platform behind them is part of the development workflow too.
