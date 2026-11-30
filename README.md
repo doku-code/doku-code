@@ -1,13 +1,14 @@
+
 <div align="center">
 
 <img
-  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=650&size=25&duration=2300&pause=750&color=F97316&center=true&vCenter=true&width=900&lines=%3E+initializing+doku--code...;%3E+software+%7C+game+development+%7C+systems;%3E+building+tools%2C+games+and+infrastructure;%3E+status%3A+always+building"
+  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=650&size=25&duration=2300&pause=750&color=F97316&center=true&vCenter=true&width=900&lines=%3E+initializing+doku--code...;%3E+devops+%7C+software+%7C+infrastructure;%3E+because+clicking+buttons+doesn%27t+scale;%3E+status%3A+always+building"
   alt="Doku Code terminal header"
 />
 
 <br />
 
-`software development` &nbsp; `game development` &nbsp; `systems & infrastructure`
+`DevOps` &nbsp; `Platform Engineering` &nbsp; `Software Development`
 
 <br /><br />
 
@@ -24,163 +25,265 @@
 
 ## About Me
 
-I graduated in video game programming in 2024, learning software development primarily
-through C++. Over time, I went deeper into the language and into lower-level
-concepts such as assembly, CPU intrinsics, performance-oriented programming,
-and how software interacts with the hardware underneath it. It also gave me the
-opportunity to work with C#, different game engines, and graphics programming
-through HLSL shaders.
+I'm a DevOps professional, with a background in
+software development, game programming and self-hosted infrastructure.
 
-I joined Studio XP as a game programming instructor, where I now teach children
-how to build games using different engines and programming tools.
+I graduated in video game programming in 2024, where I developed a
+strong interest in C++, low-level programming, CPU architecture,
+performance optimization and understanding how software interacts
+with the hardware underneath it.
 
-I decided to keep pushing further and went back to school to pursue a degree in
-Computer Science. That ended up connecting a lot of the missing pieces for me,
-and now I can't stop thinking about code, systems, and new projects to build.
+I later worked as a game programming instructor and
+pursued computer science studies.
+
+Outside of work and school, I spent much of my time building,
+breaking, rebuilding and automating my own infrastructure.
+
+Eventually, I decided to take a more direct path into the industry,
+turning the practical experience gained through my homelab and
+personal projects into a professional career.
+
+Today, I work on infrastructure automation, deployment platforms,
+GitOps workflows and developer tooling.
+
+I still enjoy software and game development, but my interests have
+grown beyond building applications. I also want to understand and
+build the systems that run them.
 
 ```cpp
 struct Developer
 {
-    const char* focus[3] = {
-        "Software Development",
-        "Game Development",
-        "Systems & Infrastructure"
-    };
+    const char* role = "DevOps";
+    const char* company = "Groupe DL";
 
-    const char* languages[7] = {
-        "C",
-        "C++",
-        "C#",
-        "JavaScript",
-        "TypeScript",
-        "Kotlin",
-        "SQL"
+    const char* focus[5] = {
+        "Platform Engineering",
+        "Infrastructure as Code",
+        "Software Development",
+        "GitOps & Automation",
+        "Distributed Systems"
     };
 
     const char* interests[5] = {
         "developer tooling",
-        "game systems",
-        "backend architecture",
-        "networked software",
-        "self-hosted infrastructure"
+        "infrastructure architecture",
+        "low-level programming",
+        "self-hosted platforms",
+        "understanding the whole stack"
     };
 
-    bool likesUnderstandingTheWholeStack = true;
+    bool automateEverything = true;
+    bool homelabEverFinished = false;
 };
 
 Developer doku;
 ```
 
-## Technicals
+## Technical Stack
 
-### Languages
-
-<p>
-  <img src="https://img.shields.io/badge/-Assembly-000?style=flat-squared&logo=assemblyscript" alt="Assembly" />
-  <img src="https://img.shields.io/badge/C-00599C?logo=c&logoColor=white" alt="C" />
-  <img src="https://img.shields.io/badge/C++-%2300599C.svg?logo=c%2B%2B&logoColor=white" alt="C++" />
-  <img src="https://custom-icon-badges.demolab.com/badge/C%23-%23239120.svg?logo=cshrp&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/CSS-639?logo=css&logoColor=fff" alt="CSS" />
-  <img src="https://img.shields.io/badge/HTML-%23E34F26.svg?logo=html5&logoColor=white" alt="HTML" />
-  <img src="https://img.shields.io/badge/php-%23777BB4.svg?&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Kotlin-%237F52FF.svg?logo=kotlin&logoColor=white" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff" alt="Python" />
-
-</p>
-
-### Frameworks & Databases
+### Infrastructure & Virtualization
 
 <p>
-  <img src="https://img.shields.io/badge/.NET-512BD4?logo=dotnet&logoColor=fff" alt=".NET" />
-  <img src="https://img.shields.io/badge/Next-%23000.svg?style=flat-squared&logo=next.js&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/react-%2320232a.svg?style=flat-squared&logo=react&logoColor=%2361DAFB" alt="React.js" />
-  <img src="https://img.shields.io/badge/bootstrap-%238511FA.svg?style=flat-squared&logo=bootstrap&logoColor=white" alt="Bootstrap" />
-  <img src="https://img.shields.io/badge/node.js-%236DA55F.svg?style=flat-squared&logo=node.js&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/laravel-%23FF2D20.svg?style=flat-squared&logo=laravel&logoColor=white" alt="Laravel" />
-  <img src="https://custom-icon-badges.demolab.com/badge/Microsoft%20SQL%20Server-CC2927?logo=mssqlserver-white&logoColor=white" alt="SQL Server" />
-  <img src="https://img.shields.io/badge/SQLite-%2307405e.svg?logo=sqlite&logoColor=white" alt="SQLite" />
-  <img src="https://img.shields.io/badge/Postgres-%23316192.svg?logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MariaDB-003545?logo=mariadb&logoColor=white" alt="MariaDB" />
-
+  <img src="https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white" />
+  <img src="https://img.shields.io/badge/TrueNAS-0095D5?style=flat-square&logo=truenas&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/Hyper--V-0078D4?style=flat-square" />
+  <img src="https://img.shields.io/badge/pfSense-212121?style=flat-square&logo=pfsense&logoColor=white" />
+  <img src="https://img.shields.io/badge/ZFS-212121?style=flat-square" />
 </p>
 
-### Game Engines
+### Containers & Orchestration
 
 <p>
-  <img src="https://img.shields.io/badge/Unity-%23000000.svg?logo=unity&logoColor=white" alt="Unity" />
-  <img src="https://img.shields.io/badge/Unreal%20Engine-%23313131.svg?logo=unrealengine&logoColor=white" alt="Unreal Engine" />
-  <img src="https://img.shields.io/badge/Godot-%23FFFFFF.svg?logo=godot-engine" alt="Godot" />
-  <img src="https://img.shields.io/badge/Construct%203-00FFDA?logo=construct3&logoColor=000" alt="Construct 3" />
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" />
+  <img src="https://img.shields.io/badge/K3s-FFC61C?style=flat-square&logo=k3s&logoColor=black" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white" />
+  <img src="https://img.shields.io/badge/Headlamp-212121?style=flat-square" />
 </p>
 
-### Systems & Tools
+### Infrastructure as Code & GitOps
 
 <p>
-  <img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://custom-icon-badges.demolab.com/badge/Windows-0078D6?logo=windows11&logoColor=white" alt="Windows" />
-  <img src="https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=F0F0F0" alt="macOS" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=fff" alt="Docker" />
-  <img src="https://img.shields.io/badge/Proxmox-E57000?&style=flat-squared&logo=Proxmox&logoColor=white" alt="Proxmox" />
-  <img src="https://img.shields.io/badge/TrueNAS-0095D5?style=flat-squared&logo=truenas&logoColor=white" alt="TrueNAS" />
-  <img src="https://img.shields.io/badge/Forgejo-FB923C?style=flat-squared&logo=forgejo&logoColor=white" alt="Forgejo" />
-  <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=fff" alt="Git" />
-  <img src="https://img.shields.io/badge/Caddy-1F88C0?style=flat-squared&logo=caddy&logoColor=white" alt="Caddy" />
-  <img src="https://img.shields.io/badge/pfSense-white?style=flat-squared&logo=pfsense&logoColor=black&color=white" alt="pfSense" />
-  <img src="https://img.shields.io/badge/Terraform-844FBA?logo=terraform&logoColor=fff" alt="Terraform" />
-  <img src="https://img.shields.io/badge/Ansible-E00?logo=ansible&logoColor=fff" alt="Ansible" />
-  <img src="https://img.shields.io/badge/Infisical-yellow?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbDpzcGFjZT0icHJlc2VydmUiIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj48cGF0aCBkPSJNNDc3LjggMTczLjZjLTIyLjEtMjIuMi01MS41LTM0LjUtODIuNy0zNC41LTI5LjUgMC01OS41IDEyLjgtODkuNCAzOC4xLTIxLjIgMTcuOS0zOCAzOC42LTQ5LjcgNTUuMi0xMC4yLTEzLjctMjYuMi0zMy4yLTQ2LjYtNTEuMy0xNC45LTEzLjQtMjkuOC0yMy45LTQ0LjItMzEuMi0xNi43LTguNS0zMi45LTEyLjgtNDgtMTIuOC0zMS4zIDAtNjAuOCAxMi4yLTgyLjkgMzQuNVMwIDIyMy41IDAgMjU1czEyLjIgNjEuMiAzNC4zIDgzLjVjMjIuMiAyMi4yIDUxLjYgMzQuNSA4Mi45IDM0LjUgMzUuNCAwIDcwLjctMjUuMiA5NC4xLTQ2LjMgMjAuNS0xOC42IDM1LjktMzcuNSA0NS00OS43IDE2LjIgMjIuMyAzNSA0Ni4xIDU1LjQgNjMuOSAyNi43IDIzLjMgNTMuMiAzNC4xIDgzLjQgMzQuMSAzMS4yIDAgNjAuNS0xMi4zIDgyLjctMzQuNiAyMi4xLTIyLjIgMzQuMy01MS45IDM0LjMtODMuNHMtMTIuMi02MS4xLTM0LjMtODMuNE0xODAuOCAyOTNjLTI0LjQgMjItNDcuNSAzNC42LTYzLjYgMzQuNi0zOS42IDAtNzEuOC0zMi42LTcxLjgtNzIuNnMzMi4yLTcyLjYgNzEuOC03Mi42YzE2LjUgMCAzOC41IDExLjYgNjIgMzIuNSAxMi42IDExLjIgMjUuNSAyNS4zIDM2LjkgNDAtMTAuNSAxMy40LTIzIDI3LTM1LjMgMzguMU0zOTUgMzI5LjVjLTE4LjggMC0zNS40LTctNTMuNi0yMi45QzMyOCAyOTUgMzE0LjEgMjc5IDI5NiAyNTQuNWMxMi4xLTE2LjYgMjUuNC0zMS4yIDM5LTQyLjkgMjEuMS0xNy44IDQxLjktMjcuMyA2MC0yNy4zIDM5LjUgMCA3MS42IDMyLjYgNzEuNiA3Mi42cy0zMi4xIDcyLjYtNzEuNiA3Mi42IiBzdHlsZT0iZmlsbDojZmZmIi8%2BPC9zdmc%2B" alt="Infisical" />
+  <img src="https://img.shields.io/badge/OpenTofu-FFDA18?style=flat-square&logo=opentofu&logoColor=black" />
+  <img src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white" />
+  <img src="https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white" />
+  <img src="https://img.shields.io/badge/Argo_CD-EF7B4D?style=flat-square&logo=argo&logoColor=white" />
+  <img src="https://img.shields.io/badge/Forgejo-FB923C?style=flat-square&logo=forgejo&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/Windmill-212121?style=flat-square" />
+  <img src="https://img.shields.io/badge/Renovate-1A1F6C?style=flat-square&logo=renovate&logoColor=white" />
 </p>
 
-### Development Environment
+### Observability
 
 <p>
-  <img src="https://img.shields.io/badge/Rider-000?logo=rider&logoColor=fff" alt="JetBrains Rider" />
-  <img src="https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=flat-squared&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA" />
-  <img src="https://custom-icon-badges.demolab.com/badge/Visual%20Studio-5C2D91.svg?&logo=visualstudio&logoColor=white" alt="Visual Studio" />
-  <img src="https://custom-icon-badges.demolab.com/badge/Visual%20Studio%20Code-0078d7.svg?logo=visualstudiocode&logoColor=white" alt="Visual Studio Code" />
-  <img src="https://img.shields.io/badge/SSMS-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server Management Studio" />
-  <img src="https://img.shields.io/badge/SourceTree-0052CC?style=flat-squared&logo=sourcetree&logoColor=white" alt="SourceTree" />
-  <img src="https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white" alt="Github" />
-  <img src="https://img.shields.io/badge/Obsidian-%23483699.svg?&logo=obsidian&logoColor=white" alt="Obsidian" />
+  <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" />
+  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Loki-212121?style=flat-square&logo=grafana&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenTelemetry-425CC7?style=flat-square&logo=opentelemetry&logoColor=white" />
 </p>
 
-## Projects
+### Networking, Identity & Security
+
+<p>
+  <img src="https://img.shields.io/badge/Authentik-FD4B2D?style=flat-square&logo=authentik&logoColor=white" />
+  <img src="https://img.shields.io/badge/Phase-212121?style=flat-square" />
+  <img src="https://img.shields.io/badge/Infisical-FFDD00?style=flat-square&logoColor=black" />
+  <img src="https://img.shields.io/badge/Devolutions-212121?style=flat-square" />
+  <img src="https://img.shields.io/badge/Entra_ID-0078D4?style=flat-square" />
+  <img src="https://img.shields.io/badge/Caddy-1F88C0?style=flat-square&logo=caddy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" />
+</p>
+
+### Programming & Scripting
+
+<p>
+  <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/C%23-239120?style=flat-square" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" />
+  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
+  <img src="https://img.shields.io/badge/Assembly-212121?style=flat-square" />
+</p>
+
+### Databases & Application Development
+
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
+  <img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white" />
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
+</p>
+
+### Game Development
+
+<p>
+  <img src="https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white" />
+  <img src="https://img.shields.io/badge/Unreal_Engine-313131?style=flat-square&logo=unrealengine&logoColor=white" />
+  <img src="https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godotengine&logoColor=white" />
+  <img src="https://img.shields.io/badge/HLSL-212121?style=flat-square" />
+  <img src="https://img.shields.io/badge/Construct_3-00FFDA?style=flat-square&logo=construct3&logoColor=black" />
+</p>
+
+---
+
+## Doku Lab
+
+> A personal infrastructure project that accidentally became
+> professional experience.
+
+Doku Lab is my privately operated infrastructure and development
+platform.
+
+What started as a homelab has progressively evolved into an
+environment for experimenting with platform engineering, distributed
+systems, infrastructure automation, networking, storage and
+application delivery.
+
+It serves as my personal environment for learning, validating
+architectural decisions and experimenting with technologies before
+applying similar concepts in professional environments.
+
+### Architecture & Direction
+
+```text
+                         Git repositories
+                                |
+                    Infrastructure as Code
+                     OpenTofu / Ansible
+                                |
+                  +-------------+-------------+
+                  |                           |
+          Virtualization                 Application delivery
+           Proxmox VE                      GitOps / Argo CD
+                  |                           |
+                  +-------------+-------------+
+                                |
+                       Kubernetes / K3s
+                                |
+                  +-------------+-------------+
+                  |             |             |
+              Platform       Developer     Self-hosted
+              services        tooling      applications
+                  |             |             |
+                  +-------------+-------------+
+                                |
+                        Shared foundations
+                                |
+            +---------+---------+---------+---------+
+            |         |         |         |         |
+         Storage   Database  Identity   Secrets  Observability
+            |         |         |         |         |
+            +---------+---------+---------+---------+
+                                |
+                    Physical infrastructure
+```
+
+### Engineering Principles
+
+- Infrastructure defined through code.
+- Git as the source of truth for deployments.
+- Reproducible and version-controlled environments.
+- Separation between infrastructure and application workloads.
+- Centralized identity and secrets management.
+- Observability as a foundational platform capability.
+- Recoverability through documented backup and restore workflows.
+- Automation over repetitive manual operations.
+
+The infrastructure is never really finished. There is always
+something to improve, automate, replace or unnecessarily overengineer.
+
+**Repositories**
+
+[Forgejo IaC →](https://git.doku-lab.net/Homelab/homelab-iac) ·
+[GitHub IaC →](https://github.com/doku-code/homelab-iac)
+
+---
+
+## Selected Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### D2Companion
+### Doku Lab — Infrastructure as Code
 
-**Desktop tooling for Diablo II: Lord of Destruction**
+**Self-hosted platform engineering**
 
-Account tracking, character expiration management, gear inspection,
-MuleLogger imports and live packet capture through Styx.
+An evolving infrastructure and application delivery platform
+built around virtualization, Kubernetes, GitOps, automation
+and self-hosted services.
 
-`C#` `networking` `data processing` `game tooling`
+`OpenTofu` `Ansible` `Kubernetes` `Proxmox` `GitOps`
 
-**Focus:** integrating game data, tooling and live system interaction.
-
-[Forgejo repository →](https://git.doku-lab.net/doku-code/D2Companion)
+[Forgejo →](https://git.doku-lab.net/Homelab/homelab-iac) ·
+[GitHub →](https://github.com/doku-code/homelab-iac)
 
 </td>
-
 <td width="50%" valign="top">
 
-### Harmony-Havoc
+### D2Companion
 
-**2D game development project**
+**Desktop tooling for Diablo II**
 
-A complete playable game built around gameplay logic, systems integration and
-bringing a full project from development to a finished result.
+Account tracking, character expiration management, gear
+inspection, MuleLogger imports and live packet capture
+through Styx.
 
-`game development` `2D` `gameplay systems`
+`C#` `Networking` `Data Processing` `Game Tooling`
 
-**Focus:** gameplay implementation and complete project delivery.
-
-[Forgejo →](https://git.doku-lab.net/doku-code/HarmonyAndHavoc) · [GitHub →](https://github.com/doku-code/HarmonyAndHavoc)
+[Forgejo →](https://git.doku-lab.net/doku-code/D2Companion)
 
 </td>
 </tr>
@@ -190,126 +293,92 @@ bringing a full project from development to a finished result.
 
 ### D2Dropper Remastered
 
-**Modernization of an existing game-related tool**
+**Legacy software modernization**
 
-Ongoing work around usability, interface improvements, search, loading
-workflows and progressive cleanup of an existing codebase.
+An ongoing effort to improve the usability, architecture,
+maintainability and workflows of an existing game-related tool.
 
-`PHP` `UI` `software maintenance` `game tooling`
+`PHP` `Software Architecture` `Modernization`
 
-**Focus:** modernization and maintenance of legacy software.
-
-[Forgejo repository →](https://git.doku-lab.net/doku-code/D2Dropper-remastered)
+[Forgejo →](https://git.doku-lab.net/doku-code/D2Dropper-remastered)
 
 </td>
-
 <td width="50%" valign="top">
 
-### Doku Lab
+### Harmony & Havoc
 
-**Self-hosted development infrastructure**
+**2D game development**
 
-My development platform includes a multi-node Proxmox environment, TrueNAS,
-Linux services, Forgejo CI runners, monitoring, backup workflows and an IaC
-stack built around Terraform, Ansible and Infisical.
+A complete playable game built around gameplay logic,
+systems integration and end-to-end project delivery.
 
-`Proxmox` `TrueNAS` `Terraform` `Ansible` `Forgejo` `Infisical` `CI/CD`
+`Game Development` `2D` `Gameplay Systems`
 
-**Focus:** building reproducible infrastructure and operating the platform behind my own development workflow.
-
-[Forgejo IaC →](https://git.doku-lab.net/Homelab/homelab-iac) · [GitHub IaC →](https://github.com/doku-code/homelab-iac)
+[Forgejo →](https://git.doku-lab.net/doku-code/HarmonyAndHavoc) ·
+[GitHub →](https://github.com/doku-code/HarmonyAndHavoc)
 
 </td>
 </tr>
 </table>
 
-## Infrastructure & Platform
-
-My self-hosted Forgejo instance runs on infrastructure that I operate myself.
-
-The homelab is also an ongoing technical project spanning virtualization,
-storage, networking, containerized services and development infrastructure.
-
-```text
-                              Internet
-                                 |
-                        router / gateway
-                                 |
-                           managed switch (VLAN incoming)
-                                 |
-          +----------------------+----------------------+----------------------+
-          |                      |                      |                      |
-      pve-core               pve-lab              pve-compute            TrueNAS SCALE
- critical services       dev / test / gaming       CI / compute          storage / data
-          |                      |                      |                      |
-   AdGuard DNS              Windows / Linux          Forgejo              ZFS pools
-   Caddy                    workstation VMs          runners                backups
-   Vaultwarden             templates / labs         automation            Nextcloud
-   Infisical                GPU workloads                                    Plex
-          |                      |                      |
-          +----------------------+----------------------+
-                                 |
-                    Terraform + Ansible + Infisical
-                         reproducible deployment
-
-Cloudflare DNS / TLS  --->  public doku-lab.net services through Caddy
-GitHub <-------------> Forgejo repositories / mirrored development workflows
-```
-
-The environment currently includes:
-
-- three Proxmox nodes with separate critical-services, lab/workstation and compute/CI roles
-- TrueNAS SCALE with ZFS-backed storage and backup workflows
-- Linux virtual machines and LXC containers
-- workstation and gaming VMs with shared hardware / GPU workloads
-- self-hosted Forgejo repositories plus selected GitHub mirrors
-- Forgejo CI runners and automated workflows
-- Terraform and Ansible for reproducible infrastructure deployment
-- Infisical-backed runtime secrets management
-- Caddy reverse proxying with Cloudflare DNS / TLS integration
-- AdGuard-backed internal DNS and service discovery
-- monitoring, backup and restore workflows
-
-`Proxmox` `TrueNAS` `ZFS` `Linux` `Terraform` `Ansible` `Forgejo` `GitHub` `Infisical` `CI/CD` `Cloudflare` `Caddy`
-
-> Hosting the repositories is only one part of the project — maintaining the
-> platform behind them is part of the development workflow too.
+---
 
 ## What I Like Working On
 
 ```text
-software/
-├── applications
-├── backend systems
-├── data & persistence
-└── developer tooling
-
-game-dev/
-├── gameplay systems
-├── tools
-├── engine work
-└── technical experimentation
-
-systems/
-├── virtualization
-├── networking
-├── storage
-├── automation
-└── self-hosting
+doku/
+├── platform-engineering/
+│   ├── developer platforms
+│   ├── GitOps
+│   ├── application delivery
+│   └── workflow automation
+│
+├── infrastructure/
+│   ├── virtualization
+│   ├── distributed systems
+│   ├── networking
+│   ├── storage
+│   └── observability
+│
+├── software/
+│   ├── backend architecture
+│   ├── developer tooling
+│   ├── systems programming
+│   └── performance optimization
+│
+├── game-development/
+│   ├── gameplay systems
+│   ├── engine programming
+│   └── technical experimentation
+│
+└── homelab/
+    ├── build
+    ├── break
+    ├── troubleshoot
+    ├── automate
+    └── repeat
 ```
 
-I am particularly interested in projects where those areas overlap: software
-that interacts closely with an existing system, tools that make complicated
-workflows easier to understand, and infrastructure that I can build and operate
-rather than treat as a black box.
+I'm particularly interested in the intersection of software
+development and infrastructure engineering: building systems
+that make complex technical operations simpler, reproducible
+and accessible.
+
+I don't just want to use the platform.
+
+I want to understand how it works, build it and make it better.
 
 ---
 
 <div align="center">
 
-<sub>build it &nbsp; // &nbsp; understand it &nbsp; // &nbsp; improve it</sub>
+<sub>build it &nbsp; // &nbsp; understand it &nbsp; // &nbsp; automate it</sub>
 
-<br />
+<br /><br />
+
+<sub>Because clicking buttons doesn't scale.</sub>
+
+<br /><br />
 
 <sub>Profile design inspired in part by <a href="https://github.com/jaenster">jaenster</a>.</sub>
 
